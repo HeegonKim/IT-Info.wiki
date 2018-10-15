@@ -44,3 +44,7 @@ FTP를 통한 NDM의 또 다른 중요한 기능은 FTP에서 사용할 수없�
 - NDM은 사전 및 사후 처리 기능을 제공합니다.
 
 - FTP에는 사후 처리 기능만 있습니다.습니다.
+
+
+
+출처 : https://ko.esdifferent.com/differences-between-ndm-and-ftp
